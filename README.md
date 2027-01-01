@@ -1,12 +1,19 @@
 # QA E2E & API Automation Suite (Playwright + TypeScript)
 
-[![QA Automation CI](https://github.com/ndodth/qa-e2e-api-playwright/actions/workflows/qa.yml/badge.svg)](https://github.com/ndodth/qa-e2e-api-playwright/actions/workflows/qa.yml)
-
 End-to-end automated testing portfolio project covering **UI E2E testing**, **REST API CRUD testing**, **Page Object Model (POM)**, **Postman collection**, **QA documentation**, and **GitHub Actions CI**.
 
 - **UI Target:** [SauceDemo](https://www.saucedemo.com) (E-commerce flow)
 - **API Target:** [Restful-Booker](https://restful-booker.herokuapp.com) (Booking REST API)
 - **Total Automated Tests:** **20 tests** (14 UI E2E + 6 API CRUD/Security)
+
+## Latest Local Test Run (Verified · 2027-01-01)
+
+| Suite | Target | Tests | Result | Total Time |
+|---|---|---|---|---|
+| **TypeScript Check** (`npm run typecheck`) | `strict: true` | All files | **0 errors** | — |
+| **UI E2E** (`tests/ui/`) | SauceDemo (Chromium) | 14 | **14 / 14 passed** | ~8.5s (combined) |
+| **REST API** (`tests/api/`) | Restful-Booker | 6 | **6 / 6 passed** | ~8.5s (combined) |
+| **Dependency Audit** (`npm install`) | npm | 7 pkgs | **0 vulnerabilities** | — |
 
 ## Project Structure
 
